@@ -153,7 +153,7 @@ IsVanishingPolynomial := function( p, F, n )
 
         deg := DegreeIndeterminate( lp, i );
         if deg >= ord then 
-            vp := Indeterminate( F, i )^ord + Indeterminate( F, i );
+            vp := Indeterminate( F, i )^ord - Indeterminate( F, i );
             Add( I, vp); 
     fi; od;
 
