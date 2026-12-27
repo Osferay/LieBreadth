@@ -339,7 +339,7 @@ InstallMethod( LieCoveredInflated, "For a integer", [IsInt], function(n)
             M;  #Maximal ideal of L to inflate in eacch step
 
     F := GF(n);
-    L := AbelianLieAlgebra( F, 2 );
+    L := LieAlgebraByStructureConstants( F, EmptySCTable( 2, Zero(F), "antisymmetric" ) );
 
     if n = 2 then
 
