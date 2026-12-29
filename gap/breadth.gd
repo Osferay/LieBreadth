@@ -64,7 +64,7 @@ DeclareAttribute( "LieAdjointMatrix", IsLieAlgebra);
 #! @Description
 #! Prints the Lie presentation of the Lie algebra $L$.
 #! @Arguments L
-DeclareAttribute( "PrintLiePresentation", IsLieAlgebra );
+DeclareOperation( "PrintLiePresentation", [ IsLieAlgebra ] );
 
 ### Breadth.gi
 #! @Section Breadth
